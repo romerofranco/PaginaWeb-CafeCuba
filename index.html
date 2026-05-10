@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Cuba — Sabor auténtico en La Rioja</title>
+  <meta name="description" content="Café Cuba, donde el sabor cubano se encuentra con el corazón de La Rioja-Argentina. Desayunos, meriendas , cenas  y buena música.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Questrial&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">
+      <img src="assets/logo/logo cafe cuba.jpg" class="nav-logo-img" alt="Café Cuba">
+      <span>CAFÉ CUBA</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#carta">Carta</a></li>
+      <li><a href="#ambiente">Ambiente</a></li>
+      <li><a href="#ubicacion">Ubicación</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+      <li><a href="#reservas" class="nav-cta">Reservar</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ===== HERO: VIDEO ===== -->
+  <section id="hero">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="assets/Video Cafe Cuba ingreso/videoactualizado.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">La Rioja - Argentina · Desde 2018</p>
+      <h1 class="hero-title">CAFÉ<br>CUBA</h1>
+      <p class="hero-subtitle">Sabor auténtico en el corazón de la ciudad</p>
+      <div class="hero-buttons">
+        <a href="#reservas" class="btn btn-primary">Reservar Mesa</a>
+        <a href="carta.html" class="btn btn-outline">Ver Carta</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <!-- Awning divider -->
+    <div class="awning-divider">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,0 L1440,0 L1440,28
+          C1410,28 1400,70 1380,70 C1360,70 1350,28 1320,28
+          C1290,28 1280,70 1260,70 C1240,70 1230,28 1200,28
+          C1170,28 1160,70 1140,70 C1120,70 1110,28 1080,28
+          C1050,28 1040,70 1020,70 C1000,70 990,28 960,28
+          C930,28 920,70 900,70 C880,70 870,28 840,28
+          C810,28 800,70 780,70 C760,70 750,28 720,28
+          C690,28 680,70 660,70 C640,70 630,28 600,28
+          C570,28 560,70 540,70 C520,70 510,28 480,28
+          C450,28 440,70 420,70 C400,70 390,28 360,28
+          C330,28 320,70 300,70 C280,70 270,28 240,28
+          C210,28 200,70 180,70 C160,70 150,28 120,28
+          C90,28 80,70 60,70 C40,70 30,28 0,28 Z" fill="#1D1D1B"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ===== NOSOTROS ===== -->
+  <section id="nosotros">
+    <div class="nosotros-grid">
+      <div class="nosotros-image-wrap reveal reveal-left">
+        <img src="assets/imagen frontal - Editado.png" alt="Fachada de Café Cuba">
+      </div>
+      <div class="nosotros-text reveal reveal-right">
+        <span class="section-label">Nuestra historia</span>
+        <h2 class="section-title">TRADICIÓN<br>& SABOR</h2>
+        <div class="gold-line"></div>
+        <p>Café Cuba nació con una misión clara: traer lo auténtico de la cultura cubana al corazón de La Rioja. Un espacio donde el café de especialidad, la gastronomía y la música se fusionan en una experiencia única e irrepetible.</p>
+        <p>Cada rincón cuenta una historia. Desde las recetas que llegan directamente de la gastronomia local hasta el ambiente cálido que nos define, cada visita a Café Cuba es un viaje que no olvidarás.</p>
+        <a href="#reservas" class="btn btn-primary" style="margin-top:1.5rem;display:inline-block;">Reservar una mesa</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section id="stats">
+    <div class="stats-grid">
+      <div class="stat-item reveal">
+        <span class="stat-number" data-target="10">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Recetas tradicionales</span>
+      </div>
+      <div class="stat-item reveal stagger-1">
+        <span class="stat-number" data-target="200">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Clientes diarios</span>
+      </div>
+      <div class="stat-item reveal stagger-2">
+        <span class="stat-number" data-target="8">0</span><span class="stat-suffix">años</span>
+        <span class="stat-label">Brindando excelencia</span>
+      </div>
+      <div class="stat-item reveal stagger-3">
+        <span class="stat-number" data-target="5">0</span><span class="stat-suffix">★</span>
+        <span class="stat-label">Valoración media</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CARTA ===== -->
+  <section id="carta">
+    <div class="carta-header">
+      <span class="section-label reveal">Lo que ofrecemos</span>
+      <h2 class="section-title reveal stagger-1">NUESTRA<br>CARTA</h2>
+      <p class="section-subtitle reveal stagger-2">De la mañana a la noche, tenemos lo que buscás</p>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-card reveal stagger-1">
+        <div class="menu-card-bg"><img src="assets/Cafes/cafe saliendo.jpg" alt="Café e infusiones"></div>
+        <div class="menu-card-overlay"></div>
+        <div class="menu-card-content">
+          <span class="menu-card-icon">☕</span>
+          <h3 class="menu-card-title">CAFÉ & INFUSIONES</h3>
+          <p class="menu-card-desc">Espresso, cortado, café con leche, infusiones especiales y más.</p>
+          <a href="carta.html" class="menu-card-link">Ver carta →</a>
+        </div>
+      </div>
+      <div class="menu-card reveal stagger-2">
+        <div class="menu-card-bg"><img src="assets/Cafes/cafes.jpg" alt="Desayunos"></div>
+        <div class="menu-card-overlay"></div>
+        <div class="menu-card-content">
+          <span class="menu-card-icon">🥐</span>
+          <h3 class="menu-card-title">DESAYUNOS</h3>
+          <p class="menu-card-desc">Medialunas, tostadas, sandwiches y opciones dulces y saladas para empezar el día.</p>
+          <a href="carta.html" class="menu-card-link">Ver carta →</a>
+        </div>
+      </div>
+      <div class="menu-card reveal stagger-3">
+        <div class="menu-card-bg"><img src="assets/Meriendas/Merienda cafeCuba.jpg" alt="Meriendas"></div>
+        <div class="menu-card-overlay"></div>
+        <div class="menu-card-content">
+          <span class="menu-card-icon">🍽️</span>
+          <h3 class="menu-card-title">MERIENDAS</h3>
+          <p class="menu-card-desc">Licuados , tostados, criollitos y meriendas auténticas de temporada.</p>
+          <a href="carta.html" class="menu-card-link">Ver carta →</a>
+        </div>
+      </div>
+      <div class="menu-card reveal stagger-1">
+        <div class="menu-card-bg"><img src="assets/cocteles.jpg" alt="Cócteles y bebidas"></div>
+        <div class="menu-card-overlay"></div>
+        <div class="menu-card-content">
+          <span class="menu-card-icon">🍹</span>
+          <h3 class="menu-card-title">CÓCTELES</h3>
+          <p class="menu-card-desc">Mojito, Cuba Libre, Daiquiri y nuestra selección exclusiva de tragos caribeños.</p>
+          <a href="carta.html" class="menu-card-link">Ver carta →</a>
+        </div>
+      </div>
+      <div class="menu-card reveal stagger-2">
+        <div class="menu-card-bg"><img src="assets/postre.jpg" alt="Postres"></div>
+        <div class="menu-card-overlay"></div>
+        <div class="menu-card-content">
+          <span class="menu-card-icon">🍮</span>
+          <h3 class="menu-card-title">POSTRES</h3>
+          <p class="menu-card-desc">Flan, budines, tres leches y muchas recetas de la casa.</p>
+          <a href="carta.html" class="menu-card-link">Ver carta →</a>
+        </div>
+      </div>
+      <div class="menu-card reveal stagger-3">
+        <div class="menu-card-bg"><img src="assets/Cenas/pizzas.jpg" alt="Eventos y noches"></div>
+        <div class="menu-card-overlay"></div>
+        <div class="menu-card-content">
+          <span class="menu-card-icon">🎵</span>
+          <h3 class="menu-card-title">Cenas</h3>
+          <p class="menu-card-desc">Noches de futbol, brunch musical todo el tiempo.</p>
+          <a href="carta.html" class="menu-card-link">Ver agenda →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AMBIENTE / MARQUEE ===== -->
+  <section id="ambiente">
+    <div class="ambiente-header">
+      <span class="section-label reveal">Nuestro espacio</span>
+      <h2 class="section-title reveal stagger-1">EL AMBIENTE</h2>
+      <p class="ambiente-desc reveal stagger-2">Un lugar donde el tiempo se detiene. Música, café y buena compañía en cada mesa.</p>
+    </div>
+    <div class="marquee-wrapper" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">CAFÉ CUBA</span>
+        <span class="marquee-dot">·</span>
+        <span class="marquee-item outline">LA RIOJA</span>
+        <span class="marquee-dot">·</span>
+        <span class="marquee-item">CALIDAD</span>
+        <span class="marquee-dot">·</span>
+        <span class="marquee-item outline">TRADICIÓN</span>
+        <span class="marquee-dot">·</span>
+        <span class="marquee-item">CAFÉ CUBA</span>
+        <span class="marquee-dot">·</span>
+        <span class="marquee-item outline">LA RIOJA</span>
+        <span class="marquee-dot">·</span>
+        <span class="marquee-item">BUENA ATENCION</span>
+        <span class="marquee-dot">·</span>
+        <span class="marquee-item outline">TRADICIÓN</span>
+        <span class="marquee-dot">·</span>
+        <span class="marquee-item">CAFÉ CUBA</span>
+        <span class="marquee-dot">·</span>
+        <span class="marquee-item outline">LA RIOJA</span>
+        <span class="marquee-dot">·</span>
+        <span class="marquee-item">PROBANOS</span>
+        <span class="marquee-dot">·</span>
+        <span class="marquee-item outline">TRADICIÓN</span>
+        <span class="marquee-dot">·</span>
+      </div>
+    </div>
+    <!-- Cards de ambiente -->
+    <div class="ambiente-cards">
+      <div class="ambiente-card reveal stagger-1">
+        <div class="ambiente-card-inner"><img src="assets/Cafes/cafes.jpg" alt="Café de especialidad"></div>
+        <p>Café de especialidad</p>
+      </div>
+      <div class="ambiente-card reveal stagger-2">
+        <div class="ambiente-card-inner"><img src="assets/Cenas/pizzas.jpg" alt="Noches en Café Cuba"></div>
+        <p>Noches en Café Cuba</p>
+      </div>
+      <div class="ambiente-card reveal stagger-3">
+        <div class="ambiente-card-inner"><img src="assets/picada.jpg" alt="Gastronomía autóctona"></div>
+        <p>Gastronomía autóctona</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESERVAS ===== -->
+  <section id="reservas">
+    <div class="reservas-content">
+      <span class="section-label reveal">¿Querés venir?</span>
+      <h2 class="section-title reveal stagger-1">RESERVÁ<br>TU MESA</h2>
+      <p class="section-subtitle reveal stagger-2">Te esperamos con los brazos abiertos</p>
+      <form class="reservas-form reveal stagger-3" id="reservaForm">
+        <!-- FormSubmit config -->
+        <input type="hidden" name="_subject" value="🍵 Nueva Reserva — Café Cuba">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+
+        <div class="form-group">
+          <label for="f-nombre">Nombre y apellido</label>
+          <input id="f-nombre" type="text" name="Nombre" placeholder="Tu nombre" required>
+        </div>
+        <div class="form-group">
+          <label for="f-telefono">Teléfono</label>
+          <input id="f-telefono" type="tel" name="Telefono" placeholder="+54 11 ...">
+        </div>
+        <div class="form-group">
+          <label for="f-fecha">Fecha</label>
+          <input id="f-fecha" type="date" name="Fecha" required>
+        </div>
+        <div class="form-group">
+          <label for="f-hora">Hora</label>
+          <select id="f-hora" name="Hora" required>
+            <option value="">Seleccioná horario</option>
+            <option>08:00 — Desayuno</option>
+            <option>09:00 — Desayuno</option>
+            <option>10:00 — Media mañana</option>
+            <option>19:00 — Merienda / Tarde</option>
+            <option>20:00 — Cena</option>
+            <option>21:00 — Cena</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="f-personas">Cantidad de personas</label>
+          <select id="f-personas" name="Personas" required>
+            <option value="">Seleccioná</option>
+            <option>1 persona</option>
+            <option>2 personas</option>
+            <option>3–4 personas</option>
+            <option>5–6 personas</option>
+            <option>7+ personas (grupo)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="f-email">Email</label>
+          <input id="f-email" type="email" name="Email" placeholder="tu@email.com">
+        </div>
+        <div class="form-group full">
+          <label for="f-mensaje">Mensaje o pedido especial</label>
+          <textarea id="f-mensaje" name="Mensaje" placeholder="¿Alguna preferencia o consulta? Cumpleaños, menú especial..."></textarea>
+        </div>
+        <button type="submit" class="btn-submit">CONFIRMAR RESERVA</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== UBICACIÓN ===== -->
+  <section id="ubicacion">
+    <div class="ubicacion-grid">
+      <div class="ubicacion-info reveal reveal-left">
+        <span class="section-label">¿Dónde estamos?</span>
+        <h2 class="section-title">ENCONTRANOS</h2>
+        <div class="gold-line"></div>
+        <div class="ubic-item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div>
+            <h4>Dirección</h4>
+            <p>La Rioja, Argentina</p>
+          </div>
+        </div>
+        <div class="ubic-item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 5.99 6l1-1.06a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <div>
+            <h4>Teléfono</h4>
+            <p>+54 (3804)-917649<br>+54 (3804)-368020</p>
+          </div>
+        </div>
+        <div class="ubic-item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <div>
+            <h4>Horarios</h4>
+            <p>Lun – Vie: 8:00 – 01:00<br>Sábado: 9:00 – 01:00<br>Domingo: 10:00 – 01:00</p>
+          </div>
+        </div>
+        <div class="ubic-item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          <div>
+            <h4>Instagram</h4>
+            <a href="https://www.instagram.com/cafe_cuba_bar/" target="_blank" rel="noopener" class="ubic-link">@cafe_cuba_bar</a>
+          </div>
+        </div>
+      </div>
+      <div class="ubicacion-mapa reveal reveal-right">
+        <iframe
+          src="https://maps.google.com/maps?q=-29.4159283,-66.8576344&z=16&output=embed&hl=es"
+          width="100%"
+          height="100%"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Ubicación Café Cuba">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER / CONTACTO ===== -->
+  <footer id="contacto">
+    <div class="footer-grid">
+      <div class="footer-brand reveal">
+        <div class="brand-name">CAFÉ CUBA</div>
+        <p class="footer-tagline">Un rincón de La Habana<br>en el corazón de La Rioja.<br>Tradición, sabor y buena música.</p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/cafe_cuba_bar/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col reveal stagger-1">
+        <h4>NAVEGACIÓN</h4>
+        <ul>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#carta">Carta</a></li>
+          <li><a href="#ambiente">Ambiente</a></li>
+          <li><a href="#reservas">Reservas</a></li>
+        </ul>
+      </div>
+      <div class="footer-col reveal stagger-2">
+        <h4>HORARIOS</h4>
+        <ul>
+          <li><span>Lun – Vie: 8:00 – 01:00</span></li>
+          <li><span>Sábado: 9:00 – 01:00</span></li>
+          <li><span>Domingo: 10:00 – 01:00</span></li>
+        </ul>
+      </div>
+      <div class="footer-col reveal stagger-3">
+        <h4>CONTACTO</h4>
+        <div class="contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          La Rioja, Argentina
+        </div>
+        <div class="contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 5.99 6l1-1.06a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +54 (3804)-917649  +54(3804)-368020
+        </div>
+        <div class="contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          nanopaez4@hotmail.com.
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Café Cuba — Todos los derechos reservados</p>
+      <p>Diseñado con ♥ por <a href="https://github.com/romerofranco">Franco Romero</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
